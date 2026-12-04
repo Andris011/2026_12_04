@@ -1,0 +1,36 @@
+{
+  "ettermek": [
+    {
+      "termek_neve": "Nike Air Max pulóver",
+      "ar": 18990,
+      "keszleten": true,
+      "meret": "L",
+      "akcios": false,
+      "id": "4qoqEeqB8t4"
+    },
+    {
+      "termek_neve": "Adidas férfi póló",
+      "ar": 7990,
+      "keszleten": true,
+      "meret": "M",
+      "akcios": true,
+      "id": "dXU25Y3hRpY"
+    },
+    {
+      "termek_neve": "Levi's farmernadrág",
+      "ar": 24990,
+      "keszleten": false,
+      "meret": "XL",
+      "akcios": false,
+      "id": "zssQNb5SlEU"
+    },
+    {
+      "termek_neve": "Puma sportcipő",
+      "ar": 21990,
+      "keszleten": true,
+      "meret": "42",
+      "akcios": true
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
