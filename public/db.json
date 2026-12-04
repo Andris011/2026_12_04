@@ -29,7 +29,8 @@
       "ar": 21990,
       "keszleten": true,
       "meret": "42",
-      "akcios": true
+      "akcios": true,
+      "id": "bjAsQ5O5vig"
     }
   ],
   "$schema": "./node_modules/json-server/schema.json"
